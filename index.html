@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Finder App</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <div class="container" id="container">
+    <div class="card">
+      <div class="front">
+        <h1>Weather Finder</h1>
+        <div class="search-box">
+          <input type="text" id="cityInput" placeholder="Enter city name" />
+          <button onclick="getWeather()" id="searchBtn">Search</button>
+        </div>
+      </div>
+
+      <div class="back">
+        <div class="weather-icon" id="icon">☀️</div>
+        <div class="temp" id="temp">0°C</div>
+        <div class="city" id="city">City</div>
+        <p id="condition">Condition</p>
+        <div class="details">
+          <div>
+            <h3 id="humidity">0%</h3>
+            <p>Humidity</p>
+          </div>
+          <div>
+            <h3 id="wind">0 km/h</h3>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+        <button onclick="goBack()">Back</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
